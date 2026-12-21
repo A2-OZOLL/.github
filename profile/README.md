@@ -15,6 +15,7 @@
 
 Give your coding assistant [this link](https://github.com/A2-OZOLL/tools/blob/main/START.md) and ask a question in your project.
 
+- **[Rejoin Check](https://github.com/A2-OZOLL/tools/blob/main/START.md#rejoin-check--can-a-player-pay-twice-or-lose-an-unlock-after-rejoining)** · Can a Roblox player lose an unlock or pay twice after rejoining? [Try the 25-coin example](https://github.com/A2-OZOLL/tools/blob/main/tests/rejoin.luau).
 - **[First Five](https://github.com/A2-OZOLL/tools/tree/main/codex/roblox-first-five/skills/roblox-first-five)** · How long does a new player have to wait before they can play?
 - **[Find My Edit](https://github.com/A2-OZOLL/tools/tree/main/codex/find-my-edit/skills/find-my-edit)** · Where did my other chat leave the change? Would it overwrite my work?
 - **[Pickcut](https://github.com/RamiNoodle733/pickcut)** · Turn a gameplay recording into a vertical clip with the action and score in view.
